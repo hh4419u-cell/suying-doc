@@ -1,9 +1,17 @@
+
+
+
+
+
+
+
 # suying-doc
 Project documentation
 # 速鹰666 官网注册入口
 
 **最新地址 / 注册地址：**  
-👉 https://sy7770.com/auth/register?code=HH70
+👉最新文本2：[包年 7 折优惠码：** `SYS30`](https://sy7770.com/auth/register?code=HH70)
+
 
 ---
 
